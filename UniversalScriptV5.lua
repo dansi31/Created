@@ -1,3 +1,5 @@
+-- CREDITS TO KLProductions FOR CHAR SYSTEM <3
+
 local executor = identifyexecutor()
 
 if table.find({"Xeno", "Solara"}, executor) then
