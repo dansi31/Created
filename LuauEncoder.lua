@@ -1,7 +1,3 @@
-
--- LuaU String Encoder
--- Real / Xeno compatible (where supported)
-
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 
