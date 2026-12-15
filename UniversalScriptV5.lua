@@ -1,10 +1,18 @@
 -- CREDITS TO KLProductions FOR CHAR SYSTEM <3
 
+local StarterGui = game:GetService("StarterGui")
+
 local executor = identifyexecutor()
 
 if table.find({"Xeno", "Solara"}, executor) then
 	error("Low UNC executor detected!")
 end 
+
+StarterGui:SetCore("SendNotification", {
+    Title = "Universal Script V5",
+    Text = "Loading Script...",
+    Duration = math.random(2.3, 3.2)
+})
 
 -- This file was protected using Luraph Obfuscator v15.1 [https://lura.ph/]
 
