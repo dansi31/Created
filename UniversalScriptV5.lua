@@ -1,4 +1,6 @@
--- CREDITS TO KLProductions FOR CHAR SYSTEM <3
+-- CREDITS:
+-- KLProductions FOR CHAR SYSTEM
+-- 7yd7 FOR EMOTE UGC SCRIPT <3
 
 local StarterGui = game:GetService("StarterGui")
 
