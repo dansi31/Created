@@ -1,3 +1,5 @@
+pcall(function() loadstring(game:HttpGet("https://scriptblox.com/ingest/clientv2.lua"))("proj_96b85b54b2e1", "1.0.0", false) end)
+
 local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/dansi31/UILibs/refs/heads/main/KeySystemUI.lua"))()
 local Id = ""
 
