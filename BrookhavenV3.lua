@@ -6,7 +6,7 @@ local success, result = pcall(function()
 end)
 
 if success and result then
-    Id = "rbxassetid://" .. result.IconImageAssetId
+    Id = "rbxassetid://" .. tostring(result.IconImageAssetId)
 else
     Id = "rbxassetid://95689821743587"
 end
