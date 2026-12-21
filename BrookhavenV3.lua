@@ -2,7 +2,7 @@ local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/dansi
 local Id = ""
 
 local success, result = pcall(function()
-    game.MarketplaceService:GetProductInfoAsync(4924922222)
+    return game.MarketplaceService:GetProductInfoAsync(4924922222)
 end)
 
 if success and result then
