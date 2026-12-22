@@ -12,7 +12,7 @@ local key = readfile(File)
 if key ~= "" then
 	print(key)
 	local success, result = pcall(function()
-		loadstring(game:HttpGet(`https://flowauth.net/v1/loaders/{Hash}.lua`))()(key)
+		loadstring(game:HttpGet(`https://flowauth.net/v1/loaders/{Hash}.lua`))(key)
 	end)
 	if success then
 		return
