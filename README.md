@@ -1,3 +1,5 @@
+# What kind of repository is this?
+
 This Repository is for my LuaU Scripts for executors.
 If you really like my scripts, pls join discord.gg/xuAswExyrt
 and follow me on scriptblox: scriptblox.com/u/mishanya2016rexab.
@@ -6,10 +8,9 @@ Every script has that badge:
 
 (means that each script is reviewed by a paid reviewer)
 
-*!! CAUTION !!
-Every script from Created/Materials (excluding AfterTpGUI.lua) can be used without my permission!*
-
-Feel free to use it in your scripts! ;)
+* **!! CAUTION !!
+Every script from Created/Materials (excluding AfterTpGUI.lua) can be used without my permission!**
+* **Feel free to use it in your scripts! ;)**
 
 With love,
 Mishanya2016rexab
