@@ -7,7 +7,7 @@ Every script has that badge:
 (means that each script is reviewed by a paid reviewer)
 
 !! CAUTION !!
-Every script from Created/Materials can be used without my permission!
+Every script from Created/Materials (excluding AfterTpGUI.lua) can be used without my permission!
 
 Feel free to use it in your scripts! ;)
 
