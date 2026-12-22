@@ -8,4 +8,8 @@ Every script has that badge:
 
 !! CAUTION !!
 Every script from Created/Materials can be used without my permission!
+
 Feel free to use it in your scripts! ;)
+
+With love,
+Mishanya2016rexab
